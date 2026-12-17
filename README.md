@@ -1,5 +1,7 @@
 # 沐宸AI · 学习导航
 
+**[沐宸AI 技术网站](https://mcai-labs.github.io/)** · [按栏目在线阅读](https://mcai-labs.github.io/#courses) · [智慧屏专题](https://mcai-labs.github.io/smart-display/) · [技术术语](https://mcai-labs.github.io/glossary/)
+
 第一次来？先挑一个想解决的问题。每个编号对应一篇已经可以打开的 GitHub 教程。微信搜 **沐宸AI**，跟皮哥一起做实验。
 
 | 栏目 | 首篇教程 | 学完能做什么 |
