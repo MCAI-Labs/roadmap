@@ -4,7 +4,7 @@
 
 | 栏目 | 首篇教程 | 学完能做什么 |
 | --- | --- | --- |
-| [🤖 AI 编程](https://github.com/MCAI-Labs/ai-coding) | [AI-001 · 我的 AGENTS.md 里，哪些话值得留下？](https://github.com/MCAI-Labs/ai-coding/tree/main/03-context-engineering/ai-001-agents-md) | 把“先看项目再改代码”改成可检查的任务说明。 |
+| [🤖 AI 编程](https://github.com/MCAI-Labs/ai-coding) | [AI-001 · 我的 AGENTS.md 里，哪些话值得留下？](https://github.com/MCAI-Labs/ai-coding/tree/main/03-context-engineering/ai-001-agents-md) | 用 MoteMQ 的主题名校验练习写 AGENTS.md，再用 Rust 测试核对 AI 的回答。 |
 | [🦀 Rust 课堂](https://github.com/MCAI-Labs/rust-course) | [RS-001 · 让第一行 Rust 程序算出一帧有多大](https://github.com/MCAI-Labs/rust-course/tree/main/01-getting-started/rs-001-hello-display) | 用 Cargo 运行、修改和测试一个只依赖标准库的小程序。 |
 | [🔌 嵌入式](https://github.com/MCAI-Labs/embedded-rust) | [ER-001 · 智慧屏省下 48 字节，要多写几次？](https://github.com/MCAI-Labs/embedded-rust/tree/main/09-graphics/er-001-screen-refresh) | 用电脑模拟分行刷屏，再对照 MoteFrame 的真实测试。 |
 | [📦 开源工坊](https://github.com/MCAI-Labs/open-source-lab) | [OS-001 · MoteMQ 怎样判断一个主题名能不能用？](https://github.com/MCAI-Labs/open-source-lab/tree/main/projects/motemq/os-001-topic-name) | 从一条边界条件读到实现、调用点和回归测试。 |
@@ -25,7 +25,7 @@
 
 [AI 研发实践](series/ai-engineering.md) · [皮哥的 Rust 100 讲](series/rust-100-lessons.md) · [嵌入式入门](series/embedded-from-zero.md) · [从零做智慧屏](series/smart-display.md)
 
-[教程索引](articles/index.md) · [学习资料](resources/) · [提交选题](https://github.com/MCAI-Labs/.github/issues/new) · [参与贡献](CONTRIBUTING.md) · [许可](LICENSE) · [返回组织主页](https://github.com/MCAI-Labs)
+[教程索引](articles/index.md) · [学习资料](resources/) · [提交选题](https://github.com/MCAI-Labs/.github/issues/new) · [课程模板](templates/lesson.md) · [参与贡献](CONTRIBUTING.md) · [许可](LICENSE) · [返回组织主页](https://github.com/MCAI-Labs)
 
 ---
 
